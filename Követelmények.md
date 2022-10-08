@@ -1,1 +1,5 @@
-# Követelmények
+## Követelmények
+
+### Funkcionális követelmények
+
+### Biztonsági követelmények
