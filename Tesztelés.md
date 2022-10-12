@@ -6,14 +6,31 @@ A tesztelés három különböző fajtára osztható. A funkcionális tesztelés
 
 A programrész logikailag helyes működését hivatott igazolni. A tesztelés Unit tesztek formájában fog megvalósulni. Elsorban minél kisebb egységek (függvények elvárt működését ellenőrzik).
 
+Kiszűrhető:
+- hibás működések
+- memoria kezeléssel kapcsolatos hibák
+
 ## Statikus teszteles
 
-### SpotBug
+A kódot és binárisokat elemzi, futtatás nélkül.
 
-### (ghidra)
+Eszközök:
+- Spotbug
+- manuálisan, egymás által írt kódot
+
+Kiszűrhető:
+- SQL Injection-t lehetővé tevő hiba
+- memoriakezelési hibák
 
 ## Dinamikus teszteles
 
-### AFL
+Futás közben elemzi a programot
 
-### Valgrind
+Eszközök:
+- AFL
+- Valgrind
+
+Kiszűrhető:
+- memoriakezelési hibák
+- crah-ek
+
