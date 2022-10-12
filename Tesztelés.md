@@ -34,3 +34,21 @@ Kiszűrhető:
 - memoriakezelési hibák
 - crah-ek
 
+---
+Az alábbiakban szeretnénk kicsit kitérni a különálló rétegek tesztelésére.
+
+## C++ parser
+
+Elsősorban olyan hibákra fektetnék a hangsúlyt ami a memóriakezelésből, vagy a file olvasásából ered. Ilyen például a memória szivárgás, a nem kívánt crashek, vagy a nem megfelelő bemenetek rossz értelmezése. 
+
+Erre a legjobb eszközök az AFL és a Valgrind. Ezen kívül szeretnénk minél nagyobb százalékát a forráskóddal unit tesztekkel lefedni.
+
+## Backend
+
+Szeretnénk ezt a rlóéteget is alaposan letesztelni. Ez a réteg az előzőnél jobban ki van téve a támadásoknak, így itt nagyobb hangsúlyt szeretnénk fektetni ezek védelmének ellenőrzésére. Szeretnénk elkerülni a databse injectionből fakadó hibákat, a jogosulatlan hozzáféréseket és az esetleges chras-eket is.
+
+A legjobb eszközök a spotbugs és ezt is szeretnénk alaposan lefedni unit tesztekkel, a funkcionális hibák elkerülésének érdekében.
+
+## Frontend
+
+## Összes
