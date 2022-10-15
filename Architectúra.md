@@ -12,4 +12,16 @@ Rendszer nyújtotta interface-ek
 
 # Szekvencia diagram
 
-Az előbb felsoroltakhoz
+## Fiók létrehozása
+
+## Bejelentkezés
+
+## Fileok feltültése
+
+## Fileok letöltése
+
+## Megjegyzések hozzáadása
+
+## Fileok törlése
+
+## Fileok módosítása
