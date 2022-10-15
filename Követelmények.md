@@ -23,6 +23,3 @@ CIA és AAA kifejtve
 Parser követelményei
 
 ## Threat assessment
-
-## Biztonsági funkcionalitás
-
