@@ -1,11 +1,13 @@
 ### Funkcionális követelmények
 
 - Bejelentkezés
-* regisztráció
-* File feltöltés
+- regisztráció
+- File feltöltés
 - File letöltés
 - megjegyzés hozzáadása
 - törlés
+
+
 
 
 - Fileok listázása
