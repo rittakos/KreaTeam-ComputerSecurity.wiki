@@ -1,4 +1,4 @@
-# Architectúra
+# Terv
 
 Rendszer nyújtotta interface-ek
 - Fiók létrehozása
@@ -10,5 +10,6 @@ Rendszer nyújtotta interface-ek
 - Fileok módosítása
 
 
-Szekvencia diagrammok:
+# Szekvencia diagram
+
 Az előbb felsoroltakhoz
