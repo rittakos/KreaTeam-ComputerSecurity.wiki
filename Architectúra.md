@@ -33,12 +33,14 @@ Az oldalon levő állományok között biztosít lehetőséget a keresésre.
 
 
 #### File-ok törlése
-
+Adminisztrátoroknak van lehetőségük feltöltött file-ok törlésére. Ehhez nyújt eszközt ez az interface.
 
 #### File-ok adatainak módosítása
 
 
 # Szekvencia diagram
+
+Az előbbi részben ismertetett interface-ek részletesebb működését, viselkedését szeretnénk szekvencia diagrammokkal szemléltetni. A fontosabb folyamatokra szeretnénk kitérni.
 
 ## Felhasználói fiók regisztrálása
 
