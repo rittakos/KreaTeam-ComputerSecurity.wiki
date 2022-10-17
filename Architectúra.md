@@ -26,16 +26,17 @@ Ez biztositja a lehetőséget a feltötltött file-ok letöltésére.
 #### File-ok keresése
 Az oldalon levő állományok között biztosít lehetőséget a keresésre.
 
-#### Megjegyzések hozzáadása a file-okhoz
-
+#### Megjegyzés
+Ezzel az interface-szel lehet megjegyzést hozzáfűzni feltöltött file-okhoz.
 
 #### Vásárlás
-
+Van lehetőség vásárlásra, ezen az interface-en keresztül.
 
 #### File-ok törlése
 Adminisztrátoroknak van lehetőségük feltöltött file-ok törlésére. Ehhez nyújt eszközt ez az interface.
 
-#### File-ok adatainak módosítása
+#### Adatok módosítása
+Adminisztrátoroknak van lehetőségük módosítani a file-ok adatait.
 
 
 # Szekvencia diagram
