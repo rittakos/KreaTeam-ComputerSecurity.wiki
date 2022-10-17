@@ -49,7 +49,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.1 regisztráció - szekvencia diagram
 </p>
 
 ## Bejelentkezés
@@ -58,7 +58,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.2 bejelentkezés - szekvencia diagram
 </p>
 
 ## Feltöltés
@@ -67,7 +67,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.3 feltöltés - szekvencia diagram
 </p>
 
 ## Letöltés
@@ -76,7 +76,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.4 letöltés - szekvencia diagram
 </p>
 
 ## Keresés
@@ -85,7 +85,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.5 keresés - szekvencia diagram
 </p>
 
 ## Megjegyzések hozzáadása
@@ -94,16 +94,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
-</p>
-
-## Vásárlás
-
-<p align = "center">
-  <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
-</p>
-<p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.6 megjegyzés - szekvencia diagram
 </p>
 
 ## Fileok törlése
@@ -112,7 +103,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.7 törlés - szekvencia diagram
 </p>
 
 ## Fileok módosítása
@@ -121,5 +112,5 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
 </p>
 <p align = "center">
-  2.0 xxx - szekvencia diagram
+  2.8 módosítás - szekvencia diagram
 </p>
