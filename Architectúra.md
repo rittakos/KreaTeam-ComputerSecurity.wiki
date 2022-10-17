@@ -88,7 +88,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   2.5 keresés - szekvencia diagram
 </p>
 
-## Megjegyzések hozzáadása
+## Megjegyzés hozzáadása
 
 <p align = "center">
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
@@ -97,7 +97,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   2.6 megjegyzés - szekvencia diagram
 </p>
 
-## Fileok törlése
+## File törlése
 
 <p align = "center">
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
@@ -106,7 +106,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
   2.7 törlés - szekvencia diagram
 </p>
 
-## Fileok módosítása
+## File módosítása
 
 <p align = "center">
   <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
