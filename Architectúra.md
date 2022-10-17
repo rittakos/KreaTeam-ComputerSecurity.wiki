@@ -3,7 +3,7 @@
 A rendszer felépítését, az alábbi komponens diagram szemlélteti.
 
 <p align = "center">
-  <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/component.png">
 </p>
 <p align = "center">
   1.0 Komponens diagram
