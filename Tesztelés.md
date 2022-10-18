@@ -13,7 +13,6 @@ Kiszűrhető:
 A kódot és binárisokat elemzi, futtatás nélkül.
 
 Eszközök:
-- Spotbug
 - manuálisan, egymás által írt kódot
 
 Kiszűrhető:
@@ -43,9 +42,9 @@ Erre a legjobb eszközök az AFL és a Valgrind. Ezen kívül szeretnénk minél
 
 ## Backend
 
-Ez a réteg az előzőnél jobban ki van téve a támadásoknak, így itt nagyobb hangsúlyt szeretnénk fektetni ezek védelmének ellenőrzésére. Szeretnénk elkerülni a databse injectionből fakadó hibákat, a jogosulatlan hozzáféréseket és az esetleges crash-eket is.
+Ez a réteg az előzőnél jobban ki van téve a támadásoknak, így itt nagyobb hangsúlyt szeretnénk fektetni ezek védelmének ellenőrzésére. Szeretnénk elkerülni a SQL injection-ből fakadó hibákat, a jogosulatlan hozzáféréseket és az esetleges crash-eket is.
 
-A leghasznosabb eszközök a spotbugs és ezt is szeretnénk alaposan lefedni unit tesztekkel, a funkcionális hibák elkerülésének érdekében.
+Szeretnénk alaposan lefedni unit tesztekkel, a funkcionális hibák elkerülésének érdekében.
 
 ## Frontend
 
