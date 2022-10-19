@@ -46,7 +46,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
 ## Felhasználói fiók regisztrálása
 
 <p align = "center">
-  <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/registration.png">
 </p>
 <p align = "center">
   2.1 regisztráció - szekvencia diagram
