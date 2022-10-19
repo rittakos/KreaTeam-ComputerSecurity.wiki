@@ -1,14 +1,14 @@
-A tesztelés három különböző fajtára osztható. A funkcionális tesztelésre, a statikus tesztelésre és a dinamikus tesztelésre. Ezek mindegyike más szempontból ellenőrzi a programo. Más típusú hibákra és sérülékenységekre hivatott felhívni a figyelmet.
+A tesztelés három különböző fajtára osztható. A funkcionális tesztelésre, a statikus tesztelésre és a dinamikus tesztelésre. Ezek mindegyike más szempontból ellenőrzi a programot. Más típusú hibákra és sérülékenységekre hivatott felhívni a figyelmet.
 
 ## Funkcionális tesztelés
 
-A programrész logikailag helyes működését hivatott igazolni. A tesztelés Unit tesztek formájában fog megvalósulni. Elsorban minél kisebb egységek (függvények elvárt működését ellenőrzik).
+A programrész logikailag helyes működését hivatott igazolni. A tesztelés Unit tesztek formájában fog megvalósulni. Első sorban minél kisebb egységek (függvények elvárt működését ellenőrzik).
 
 Kiszűrhető:
 - hibás működések
-- memoria kezeléssel kapcsolatos hibák
+- memória kezeléssel kapcsolatos hibák
 
-## Statikus teszteles
+## Statikus tesztelés
 
 A kódot és binárisokat elemzi, futtatás nélkül.
 
@@ -17,9 +17,9 @@ Eszközök:
 
 Kiszűrhető:
 - SQL Injection-t lehetővé tevő hiba
-- memoriakezelési hibák
+- memóriakezelési hibák
 
-## Dinamikus teszteles
+## Dinamikus tesztelés
 
 Futás közben elemzi a programot
 
@@ -28,8 +28,8 @@ Eszközök:
 - Valgrind
 
 Kiszűrhető:
-- memoriakezelési hibák
-- crah-ek
+- memóriakezelési hibák
+- crash-ek
 
 ---
 Az alábbiakban szeretnénk kicsit kitérni a különálló rétegek tesztelésére.
