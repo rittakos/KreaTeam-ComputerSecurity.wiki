@@ -43,7 +43,7 @@ Adminisztrátoroknak van lehetőségük módosítani a file-ok adatait.
 
 Az előbbi részben ismertetett interface-ek részletesebb működését, viselkedését szeretnénk szekvencia diagrammokkal szemléltetni. A fontosabb folyamatokra szeretnénk kitérni.
 
-## Felhasználói fiók regisztrálása
+## Regisztráció
 
 <p align = "center">
   <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/registration.png">
