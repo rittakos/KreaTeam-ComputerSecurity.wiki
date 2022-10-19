@@ -82,7 +82,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
 ## Keresés
 
 <p align = "center">
-  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/search.png">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/search2.png">
 </p>
 <p align = "center">
   2.5 keresés - szekvencia diagram
