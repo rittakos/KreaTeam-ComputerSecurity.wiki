@@ -100,7 +100,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
 ## File törlése
 
 <p align = "center">
-  <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/delete.png">
 </p>
 <p align = "center">
   2.7 törlés - szekvencia diagram
