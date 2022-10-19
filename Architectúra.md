@@ -55,7 +55,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
 ## Bejelentkezés
 
 <p align = "center">
-  <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/login.png">
 </p>
 <p align = "center">
   2.2 bejelentkezés - szekvencia diagram
@@ -64,7 +64,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
 ## Feltöltés
 
 <p align = "center">
-  <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/upload.png">
 </p>
 <p align = "center">
   2.3 feltöltés - szekvencia diagram
@@ -73,7 +73,7 @@ Az előbbi részben ismertetett interface-ek részletesebb működését, viselk
 ## Letöltés
 
 <p align = "center">
-  <img src = "https://c4.wallpaperflare.com/wallpaper/382/758/444/turkey-dreams-of-cappadocia-avanos-nevsehir-wallpaper-preview.jpg">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Diagrams/sequence/download.png">
 </p>
 <p align = "center">
   2.4 letöltés - szekvencia diagram
