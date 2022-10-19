@@ -70,3 +70,63 @@ A CAFF fájlformátum egy tömörítés nélküli animáció formátum. Ez a for
 A Parsernek fel kell ismernie a CAFF formátumot és ebből elő kell tudnia állítani egy előnézet képet, amely megjelenik a webshop felületén. 
 
 ## Threat assessment
+
+![Adatfolyam ábra](https://user-images.githubusercontent.com/61637827/196777683-f55ee0c3-1d9b-4b1b-add5-0bf8e501a982.png)
+
+A rendszer üzemeltetéséhez szükségünk lesz fizikai assetekre. Egyrészt kelleni fognak a szerverek, fizikai gépek saját szerverteremben, vagy valamilyen cloud szolgáltatótól bérelve, amin a szoftvert futtathatjuk (a szerverek pontos száma méretezési kérdés, aminél a felhasználók számát figyelembe kell vennünk, cloud környezetben ez könnyen módosítható). A távoli elérést biztosítandó, hálózati eszközökre is szükségünk lesz.
+
+A use case-k alapján kétféle emberi assetet tudunk meghatározni: felhasználó és admin.
+
+A rendszer logikai assetekből fog még állni, ami a felhasználók és feltöltött fájlok tárolását, kezelését foglalja magában, valamint a parsert, ami feldolgozza a fájlokat.
+
+A rendszert el kell érniük távolról a felhasználóknak, ezért a rendszer felületét böngészőben fogjuk megjeleníteni a felhasználók számára. Mivel minden tevékenység bejelentkezéshez között (a regisztrációt leszámítva), ezért szükségünk lesz egy autentikációt megvalósító komponensre. Ennek a komponensnek szüksége van a felhasználók adataira, amiket egy adatbázisban fogunk tárolni. A felhasználók számára biztosítani kell, hogy kilistázzák és megnézzék az előnézetét a fájloknak, újakat töltsenek fel, töröljenek, hozzászólást írhassanak.
+
+A fájlok kezeléséhez 4 assetre lesz szükségünk, egy adatbázisra, ahol a metaadatok tárolódnak, egy külön logikai komponensre, ami kezeli a fájlokat és az adataikat, egy parserre ami feldolgozza és validálja a fájlokat, illetve a szerver fájlrendszerére, ahol eltároljuk azokat.
+
+Felhasználók számára funkcionális követelmények a következők: regisztráció, bejelentkezés, fájlok listázása, fel és letöltése, előnézet megtekintése, saját fájlok törlése.
+
+Az admin funkcionális követelményei ugyanazok, mint a felhasználók esetében, plusz ezen felül tudja bármelyik felhasználó fájlját törölni, illetve felhasználók adatait módosítani.
+
+### Támadói modell:
+
+* A támadói modell kidolgozásához figyelembe vesszük a következőket:
+* Megszemélyesítés (spoofing)
+* Hamisítás (tampering)
+* Tevékenységek letagadása (repudiation)
+* Információ szivárgás (information disclosure)
+* Szolgáltatás-megtagadás (denial of service)
+* Jogosultsági szint emelése (elevation of privilege)
+
+**Megszemélyesítés:**
+
+A felhasználó megpróbálhatja más felhasználónak vagy adminnak kiadni magát, így megpróbálhat törölni nem hozzá tartozó fájlokat, módosítani más felhasználók adatait és törölni más felhasználókat. A megszemélyesítés kiküszöbölésére json web token segítségével fogjuk a felhasználókat azonosítani, ami egy digitálisan aláírt token, ha a felhasználó megpróbálja módosítani a tartalmát, hogy másnak adja ki magát, akkor a token érvénytelen lesz és a rendszer megtagadja a hozzáférést.
+
+**Hamisítás**
+
+A felhasználók megpróbálhatják meghamisítani a rendszer elkülönülő részei közti kommunikációt, például az adatbázis szerver és a webszerver közötti kommunikációt. Ennek a védelme érdekében a rendszer egy belső hálózaton fog üzemelni és kívülről csak az általunk megengedett api-k lesznek elérhetőek a kliensnek.
+
+**Tevékenységek letagadása**
+
+A rendszer minden fontos eseményt naplózni fog, így látható lesz, hogy ki mikor mit csinált.
+
+**Információ szivárgás**
+
+Információ úgy szivároghat a rendszerből, ha valaki hozzáférést szerez az adatbázisunkhoz. Ez ellen több lépésben is védekezünk. Ahogy korábban említésre került, az adatbázis is egy belső hálózaton fog futni, amihez elméletileg nem szabadna illetékteleneknek hozzáférnie. Ha mégis hozzáférne valaki, az adatbázis elérés is autentikációhoz kötött, hogy belső hálózaton is csak a megfelelő jogosultságú ember (például rendszergazda) férhessen hozzá. Ha valaki még így is hozzáfér és lementi a tartalmát, akkor sem jut hozzá hasznos adatokhoz, mert az érzékeny információk például jelszavak hash-elve lesznek tárolva, így nem lehet visszafejteni.
+
+**Szolgáltatás-megtagadás**
+
+Szolgáltatás megtagadás például DDoS támadás ellen kevésbé védett a rendszer, itt nem az implementációnkon múlik, hanem a szerverek kapacitásán. A szerver üzemeltetője dinamikusan skálázhatja a futó szerver példányokat, mert a token alapú autentikációnál a szerveren nem tárolódik session, több példány esetén mindegy mikor melyikhez megy be a kérés. Továbbá tűzfalon is tilthatják a gyanús IP címeket.
+
+**Jogosultsági szint emelése**
+
+A felhasználók jogosultságai is az access token-ben tárolódnak, amiknek a módosítása érvényteleníti azokat a digitális aláírás miatt. Az érvénytelen tokennel érkező kéréseknél a hozzáférés meg lesz tagadva.
+
+**Szükséges biztonsági funkcionalitások**
+
+Először is, a webshop használatához autentikációt kell megvalósítanunk. Mivel a tervezett rendszerrel böngészőn keresztül léphetnek interakcióba a felhasználók, jelszó alapú autentikációt választottunk.
+
+A felhasználókhoz 2 szerepkört tudunk meghatározni: felhasználó és adminisztrátor. Az egyes tevékenységek csak bizonyos szerepkörbe tartozó felhasználók számára elérhetőek, ezért a tevékenységek elvégzése előtt ellenőriznünk kell, hogy az adott felhasználó jogosult-e egy adott művelet végrehajtására. Ehhez szerep alapú autorizációs mechanizmust implementálunk.
+
+Az adminisztrátorok tevékenységét nem igazán korlátozzák a biztonsági követelmények: hozzáférhetnek a felhasználók adataihoz, törölhetik őket és a feltöltött fájljaikat is törölhetik. Az ő (és a többi felhasználó) elszámoltathatóságához fontos a tevékenységek naplózása.
+A felhasználók személyes adatait és az autentikációhoz szükséges jelszót védenünk kell szivárgás és illetéktelen hozzáférés ellen. Azért a személyes adatokat titkosítanunk kell tárolás és átvitel során, a jelszavakat pedig biztonságosan kell tárolnunk (hashelés és sózás). A felhasználói fiókok biztonságához a következő jelszó policy-t használjuk: minimum 8 karakter, minimum 1 kis- és 1 nagybetű továbbá 1 szám szükséges.
+
