@@ -2,6 +2,18 @@ A Parser C++ nyelven íródott. Funkcionalitását tekintve két féleképpen ha
 
 ## Telepítés
 
+A fordításhoz cpp20-as szabványú fordító szükséges.
+
+CMake segítségével project generálása és fordítása.
+Adjuk ki az alábbi parancsokat a root könyvtárban (ahol van a CMakeLists.txt):
+
+```
+mkdir build
+cd build
+cmake ..
+cmake --build .
+```
+
 ## Használat
 
 ## Megvalósítás
