@@ -33,7 +33,7 @@ Az elsőt futtatva az 1.caff példa file-ra, az alábbi eredményt kapjuk:
 A második opciót futtatva pedig az alábbi adatokat nyerhetjük ki:
 
 <p align = "center">
-  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/ExampleFiles/out.bmp">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/ExampleFiles/dataout.png">
 </p>
 
 ## Megvalósítás
