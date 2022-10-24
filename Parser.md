@@ -39,3 +39,10 @@ A második opciót futtatva pedig az alábbi adatokat nyerhetjük ki:
 ## Megvalósítás
 
 ## Tesztelés
+
+### Valgrind
+
+Valgrind futásának eredménye:
+<p align = "center">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Images/valgrindresult.png">
+</p>
