@@ -16,6 +16,26 @@ cmake --build .
 
 ## Használat
 
+A lefordított parser.exe futtatható parancssorból, az alábbi paraméterezéssel:
+```
+parser.exe input.caff preview output.bmp
+parser.exe input.caff data
+```
+
+Az első beolvassa és feldolgozza a caff file-t és készít belőle egy előnézetet bmp formátumban. A másidok feldolgozza és validálja a caff file-t, ezek után visszaadja annak fontostulajdonságait.
+
+Az elsőt futtatva az 1.caff példa file-ra, az alábbi eredményt kapjuk:
+
+<p align = "center">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/ExampleFiles/out.bmp">
+</p>
+
+A második opciót futtatva pedig az alábbi adatokat nyerhetjük ki:
+
+<p align = "center">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/ExampleFiles/out.bmp">
+</p>
+
 ## Megvalósítás
 
 ## Tesztelés
