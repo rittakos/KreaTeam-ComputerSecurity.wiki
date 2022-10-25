@@ -46,3 +46,19 @@ Valgrind futásának eredménye:
 <p align = "center">
   <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Images/valgrindresult.png">
 </p>
+
+Az eredmény alapján nincsen a programban memória szivárgás vagy más hiba.
+
+### AFL
+
+Az AFL letöltés után futtatható. Két féleképpen futtattuk, kipróválva a kétféle funkcionalitást.
+
+Preview kép generálása nélkül:
+<p align = "center">
+  <img src = "">
+</p>
+
+Preview kép generálásával:
+<p align = "center">
+  <img src = "">
+</p>
