@@ -41,7 +41,10 @@ A második opciót futtatva pedig az alábbi adatokat nyerhetjük ki:
 ## Tesztelés
 
 ### Valgrind
-
+```
+valgrind ./parser 1.caff data
+valgrind ./parser 1.caff preview out.bmp
+```
 Valgrind futásának eredménye:
 <p align = "center">
   <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Images/valgrindresult.png">
@@ -53,12 +56,14 @@ Az eredmény alapján nincsen a programban memória szivárgás vagy más hiba.
 
 Az AFL letöltés után futtatható. Két féleképpen futtattuk, kipróválva a kétféle funkcionalitást.
 
+A futtatáshoz [ezt a script-et]("https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Parser/fuzz.sh") futtattuk. A programnak módosítani (lekötni) kellett a második két paraméterét a használathoz.
+
 Preview kép generálása nélkül:
 <p align = "center">
-  <img src = "">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Images/afl1.png">
 </p>
 
 Preview kép generálásával:
 <p align = "center">
-  <img src = "">
+  <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Images/afl2.png">
 </p>
