@@ -56,7 +56,7 @@ Az eredmény alapján nincsen a programban memória szivárgás vagy más hiba.
 
 Az AFL letöltés után futtatható. Két féleképpen futtattuk, kipróválva a kétféle funkcionalitást.
 
-A futtatáshoz [ezt a script-et]("https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Parser/fuzz.sh") futtattuk. A programnak módosítani (lekötni) kellett a második két paraméterét a használathoz.
+A futtatáshoz [ezt a script-et](https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Parser/fuzz.sh) futtattuk. A programnak módosítani (lekötni) kellett a második két paraméterét a használathoz.
 
 Preview kép generálása nélkül:
 <p align = "center">
