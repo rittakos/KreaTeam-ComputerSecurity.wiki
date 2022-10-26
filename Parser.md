@@ -67,3 +67,5 @@ Preview kép generálásával:
 <p align = "center">
   <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Images/afl2.png">
 </p>
+
+A futás eredményeibőé látható, hogy nem történt crash.
