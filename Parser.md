@@ -22,7 +22,7 @@ parser.exe input.caff preview output.bmp
 parser.exe input.caff data
 ```
 
-Az első beolvassa és feldolgozza a caff file-t és készít belőle egy előnézetet bmp formátumban. A másidok feldolgozza és validálja a caff file-t, ezek után visszaadja annak fontostulajdonságait.
+Az első beolvassa és feldolgozza a caff file-t és készít belőle egy előnézetet bmp formátumban. A másidok feldolgozza és validálja a caff file-t, ezek után visszaadja annak fontos tulajdonságait.
 
 Az elsőt futtatva az 1.caff példa file-ra, az alábbi eredményt kapjuk:
 
@@ -50,7 +50,7 @@ Valgrind futásának eredménye:
   <img src = "https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Images/valgrindresult.png">
 </p>
 
-Az eredmény alapján nincsen a programban memória szivárgás vagy más hiba.
+Az eredmény alapján nincsen a programban memória szivárgás vagy más hiba. Lefuttattuk mind a három teszt file-lal, mindkét módon. Egyik eset sem hozott ki hibát.
 
 ### AFL
 
