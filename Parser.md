@@ -38,6 +38,11 @@ A második opciót futtatva pedig az alábbi adatokat nyerhetjük ki:
 
 ## Megvalósítás
 
+A megvalósítás szempontjából két féle biztonságra ügyeltem. Az egyik, hogy a felhasználók vagy támadók ellen legyen védelem. A másik a rossz továbbfejlesztés elleni védelem.
+
+A megoldásban igyekeztem olyan szabvány beli eszközöket használni amik biztonságosabbá teszik a programot. Ezen kívül igyekeztem arra is figyelni, hogy minél pontosabban meg tudjuk mondani a felhasználónak mi is volt a probléma hiba esetén. A memóriaszivárgások és más erőforrások fel nem szabadítására okos pointer-eket és a [RAII](https://en.cppreference.com/w/cpp/language/raii) elvet igyekeztem használni.
+
+
 ## Tesztelés
 
 ### Valgrind
