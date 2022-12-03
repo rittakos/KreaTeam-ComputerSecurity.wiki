@@ -8,4 +8,6 @@
 
 ### A natív komponenshez kapcsolódó dokumentumok
 
+[Parser](https://github.com/rittakos/KreaTeam-ComputerSecurity/wiki/Parser)
+
 ### Az implementációhoz és teszteléshez kapcsolódó dokumentumok
