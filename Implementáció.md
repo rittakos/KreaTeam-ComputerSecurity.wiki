@@ -37,3 +37,22 @@ A service rétegben már biztosak lehetünk abban a korábbi védelmek miatt, ho
 * Caff fájl letöltésénél a felhasználó megvásárolta-e a fájlt vagy a sajátja vagy admin
 
 ## Frontend
+
+Frontenden a hozzáféréskezelés szempontjából a user service, api interceptor és a path-okhoz tartozó access guard fontos.
+
+### User service
+
+Ebben a service-ben tartjuk számon a belépett felhasználóhoz köthető adatokat. Amikor a felhasználó accessToken-je közelít a lejárathoz, vagy az oldal betöltésekor lejárt, akkor újat kérünk a backend-től a refresh token segítségével. Ha az új token kérés sikertelen (például mert már a refresh token is lejárt, vagy próbálta átírni a token tartalmát) akkor kiléptetjük a felhasználót. A komponensek ettől a service-től kérhetik le a belépett felhasználó adatait és jogait.
+
+### API interceptor
+
+Ez egy http interceptor, ami módosítani tudja a http kéréseket. Amikor kiküldünk egy kérést a backend felé, akkor header-ben beállítja a user service-től lekért access token-t és így továbbítja a kérést a backend felé. Így nem kell a fejlesztőnek minden alkalommal kézzel megadnia ezt, minden automatikusan megy.
+
+### Access guard
+
+A frontend routing-ban megadható egy canActivate paraméter, ami segítségével ellenőrizhetjük, hogy a felhasználó elérheti-e az adott oldalt. Továnni információkat adunk meg a data paraméternél, amik segítségével a guard dolgozik. Az egyik, hogy milyen fajta hozzáférés kell, a másik pedig hogy hova irányítson át a komponens, ha ez nincs meg a felhasználónak. 3 féle hozzáférés lehet:
+* requiresLogout: a felhasználó kijelentkezve érheti csak el
+* requiresLogin: csak bejelentkezett felhasználó érheti el
+* requiresAdmin: csak admin joggal rendelkező felhasználó érheti el
+
+Ha a felhasználó nem felel meg akritéruimnak akkor a redirectTo paraméterben megadott helyre lesz átirányítva.
