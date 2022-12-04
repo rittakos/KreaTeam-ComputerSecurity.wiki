@@ -1,0 +1,39 @@
+# Implementáció
+
+A teljes rendszert Docker segítségével lehet a legegyszerűbben futtatni, az egyes részek külön konténerekben szeparáltan futnak, külön alhálózaton, így minden mástól el vannak szigetelve.
+
+Felépítés:
+* Frontend: Angular-ban készült
+* Backend: Spring Boot-ban készült
+* Adatbázis: MySQL
+
+A Docker-es környezetben a rendszert kívülről csak meghatározott elérési utakon lehet elérni, hogy esetleges támadás esetén ne lehessen hozzáférni semmi olyanhoz amit nem publikáltunk a külvilág felé. Ez egy API gateway (Traefik) segítségével van megoldva, ami csak a /api/* kéréseket továbbítja a backend felé, a / kérésre az index.html-t adja vissza és csak a /*.css, /*.js, /*.ico, /*.html és /assets/* utakon érhető el a statikus fájlokat kiszolgáló szerver, minden másra 404-es hibát küld vissza.
+A Traefik, Spring-es backend és a statikus szerver egy belső hálózaton osztozik, továbbá a Spring-es szerver és az adatbázis egy másikon is, így biztosítva hogy az adatbázist ne is érjék el más komponensek, ezzel ki van zárva az is, hogy az API gateway-en keresztül bármi módon hozzáférjenek.
+
+## Futtatás
+
+Ha csak ki szeretnénk próbálni a rendszert akkor a legegyszerűbb, ha dockerrel futtatjuk a dev verziót. Ekkor a Webshop mappába kell navigálni és kiadni a `docker-compose -f .\docker-compose-dev.yaml up -d` parancsot, a szerver el is fog indulni. Ebben az esetben a backendet maven fogja buildelni majd futtatni. A parser és a frontend build is konténerek által van buildelve.
+
+Ha nem szeretnénk hogy minden újrainduláskor buildeljen a backend akkor a `docker-compose -f .\docker-compose-prod.yaml up -d` parancs kiadására van szökség. Ebben az esetben egy jre-s konténer fogja futtatni az előre buildelt backendet. Itt fontos hogy előtte futtassuk a `mvnw clean package -DskipTests` parancsot, hogy a build-elt backend jar már rendelkezésre álljon.
+
+További infó: [https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Webshop/README.md](https://github.com/rittakos/KreaTeam-ComputerSecurity/blob/main/Webshop/README.md)
+
+## Backend
+
+A backend Spring Boot felhasználásával készült. A biztonság szempontjából a kontrollerek, servicek és a Spring security felhasználásával készült autentikáció fontos
+
+### Spring security
+
+Az autentikáció és autorizáció Spring security segítségével lett megoldva. A konfigurációban megadott elérési utak elérhetőek bejelentkezés nélkül, minden más automatikusan bejelentkezést igényel. Ezzel biztosított, hogy nem felejtünk el levédeni valami API-t. Az autentikáció és autorizáció JSON Web Token segítségével van megoldva. A tokenben szerepelnek a felhasználó azonosításához szükséges adatok és egy digitális aláírás ami biztosítja, hogy a felhasználói adatokat ne lehessen átírni. Két féle token van, egy rövidbb lejáratú access token ami minden kéréssel elküldésre kerül és egy hosszabb lejáratú refresh token, ami segítségével új token kérhető, ha az access token lejár.
+
+### Kontrollerek
+
+A Spring security támogatja a role alapú autentikációt, ami a rendszernél ki is lett használva. A felhasználóknak vannak role-jaik, ami lehet user vagy admin. A kontrollerek elláthatók @PreAuthorize annotációkkal, amik esetén a spring security ellenőrzi a felhasználó szerepköreit és ha nincs meg a megfelelő akkor el sem jut a hívás a kontrollerhez. Egy példa admin role-ra: `@PreAuthorize("hasRole('ADMIN')")`
+
+### Service-k
+
+A service rétegben már biztosak lehetünk abban a korábbi védelmek miatt, hogy a felhasználó be van lépve és az eléréshez van joga. Itt már csak néhány plusz logika van a hozzáférés ellenőrzésére, példák a teljesség igénye nélkül:
+* Törlésnél ellenőrizzük, hogy a felhasználó a saját feltöltését törli-e vagy rendelkezik-e admin joggal, ebben a két esetben megengedett a művelet
+* Caff fájl letöltésénél a felhasználó megvásárolta-e a fájlt vagy a sajátja vagy admin
+
+## Frontend
