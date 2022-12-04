@@ -11,3 +11,5 @@
 [Parser](https://github.com/rittakos/KreaTeam-ComputerSecurity/wiki/Parser)
 
 ### Az implementációhoz és teszteléshez kapcsolódó dokumentumok
+
+[Implementáció](https://github.com/rittakos/KreaTeam-ComputerSecurity/wiki/Implement%C3%A1ci%C3%B3)
