@@ -68,7 +68,7 @@ Az a beadás óta meg lett változtatva a file adatainak kiírása. Mostmár JSO
 
 ## Frontend
 
-Frontenden a hozzáféréskezelés szempontjából a user service, api interceptor és a path-okhoz tartozó access guard fontos.
+Frontenden a hozzáféréskezelés szempontjából a user service, api interceptor és a path-okhoz tartozó access guard fontos. Továbbá a regisztrációnál és a fájlok feltöltésénél található input validáció segíti a megfelelő inputok beérkezését. 
 
 ### User service
 
@@ -86,3 +86,8 @@ A frontend routing-ban megadható egy canActivate paraméter, ami segítségéve
 * requiresAdmin: csak admin joggal rendelkező felhasználó érheti el
 
 Ha a felhasználó nem felel meg akritéruimnak akkor a redirectTo paraméterben megadott helyre lesz átirányítva.
+
+### Input validációk
+
+A Regisztrációs oldalon minden input mezőt validáció segít. Ennek célja azt segíteni, hogy megfelelő adatok érkezzenek be a rendszerbe. Ha valamilyen validációs szempontnak nem felelnek meg a beérkezett értékek, akkor erről egy felirat tájékoztatja a felhasználót. Ilyen validációk a megfelelő jelszó, felhasználó név és név hosszúság, illetve a megfellelő email cím formátum ellenőrzése. Valamint a mezők kötelezővé tétele, így nem marad ki olyan adat, amelyre szükség van a későbbi felhasználás szempontjából.
+A Regisztrációs oldal mellett a Fájlok feltöltése oldalon is megtalálható validáció. Itt ami kiemelendő, az a feltöltendő fájlt formátumának ellenőrzése. Mivel a rendszer csak .caff fájlokat fogad el, így más megadott fájl esetén a feltöltés gomb letiltásra kerül, ezzel védve a további rendszereket esetleges kártékony fájloktól. 
