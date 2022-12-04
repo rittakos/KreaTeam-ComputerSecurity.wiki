@@ -36,6 +36,36 @@ A service rétegben már biztosak lehetünk abban a korábbi védelmek miatt, ho
 * Törlésnél ellenőrizzük, hogy a felhasználó a saját feltöltését törli-e vagy rendelkezik-e admin joggal, ebben a két esetben megengedett a művelet
 * Caff fájl letöltésénél a felhasználó megvásárolta-e a fájlt vagy a sajátja vagy admin
 
+### Parser
+
+A parser dokumentációja itt érhető el: [Parser](https://github.com/rittakos/KreaTeam-ComputerSecurity/wiki/Parser)
+
+Az a beadás óta meg lett változtatva a file adatainak kiírása. Mostmár JSON formátumbe lehet kiírni a standard outputra vagy fileba. Egy példa itt látható:
+
+```
+{
+        "File": "C:\Projects\KreaTeam-ComputerSecurity\ExampleFiles\1.caff",
+        "Creator": "Test Creator",
+        "Creation Time": "2020.7.2. 14:50",
+        "Animation Count": "2",
+        "Duration": "2000",
+        "Width": "1000",
+        "Height": "667",
+        "Captions":
+        [
+                "Beautiful scenery"
+        ],
+        "Tags":
+        [
+                "landscape",
+                "sunset",
+                "mountains"
+        ]
+}
+```
+
+
+
 ## Frontend
 
 Frontenden a hozzáféréskezelés szempontjából a user service, api interceptor és a path-okhoz tartozó access guard fontos.
